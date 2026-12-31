@@ -3,498 +3,803 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MPM Karuna Hospital — Multi-Specialty Care</title>
+  <title>MPM Karuna Hospital — Multi-Specialty Healthcare</title>
   <meta
     name="description"
-    content="MPM Karuna Hospital is a multi-specialty hospital founded by Mourya, Prashanth, and Mohan."
+    content="MPM Karuna Hospital is a multi-specialty hospital founded by Mourya, Prashanth, and Mohan, offering 12 clinical specialties and 24×7 emergency care."
   />
+  <meta property="og:title" content="MPM Karuna Hospital — Multi-Specialty Healthcare" />
+  <meta property="og:description" content="Trusted multi-specialty healthcare founded by Mourya, Prashanth, and Mohan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/exterior.jpg" />
   <link rel="icon" type="image/webp" href="assets/mpm-karuna-logo.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hospital",
+      "name": "MPM Karuna Hospital",
+      "description": "Multi-specialty hospital founded by Mourya, Prashanth, and Mohan.",
+      "telephone": "+91-XXXX-XXXXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[Street Address Placeholder]",
+        "addressLocality": "[City Placeholder]",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Edge-to-Edge Editorial Header -->
-  <header class="topbar" id="topbar">
-    <div class="topbar-inner">
-      <a href="#top" class="brand" aria-label="MPM Karuna Hospital Home">
-        <span class="brand-lotus" aria-hidden="true">
+  <!-- 1. Top Bar: Emergency, Ambulance & Address -->
+  <div class="top-bar" role="region" aria-label="Emergency and location bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-group">
+        <a href="#faq-location" class="top-bar-item top-bar-er">
+          <span class="er-badge-dot" aria-hidden="true"></span>
+          <span>24×7 Emergency: <strong>+91 XXXX-XXXXXX</strong></span>
+        </a>
+        <span class="top-bar-item top-bar-ambulance">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h18v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4Zm1.5 0L6 6.5A2 2 0 0 1 8 5h6l4 4 1.5 4"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>
+          <span>Ambulance: +91 XXXX-XXXXXX</span>
+        </span>
+      </div>
+      <div class="top-bar-group top-bar-address">
+        <span class="top-bar-item">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.2"/></svg>
+          <span>[Street Address, City — Placeholder]</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="MPM Karuna Hospital Home">
+        <span class="brand-mark" aria-hidden="true">
           <img src="assets/mpm-karuna-logo.webp" alt="" width="1024" height="1024" />
         </span>
-        <span class="brand-word">
-          <strong>MPM KARUNA</strong>
-          <small>HOSPITAL</small>
+        <span class="brand-name">
+          <strong>MPM Karuna Hospital</strong>
+          <span>Multi-Specialty Care</span>
         </span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#departments">Specialties</a>
-        <a href="#facilities">Facilities</a>
-        <a href="#founders">Founders</a>
-        <a href="#visit">Book &amp; Visit</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="departments.html">Departments</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html">Contact</a>
       </nav>
 
-      <div class="topbar-actions">
-        <a href="#visit" class="er-link" title="24×7 Emergency line (draft placeholder)">
-          <span class="er-dot" aria-hidden="true"></span>
-          <span class="er-text">24×7 Emergency</span>
-        </a>
-        <button type="button" class="btn-solid" data-open-booking>
-          Book appointment
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking="">
+          Book Appointment
         </button>
         <button
           type="button"
-          class="burger"
-          id="burger"
+          class="menu-toggle"
+          id="menu-toggle"
           aria-expanded="false"
-          aria-controls="mobile-menu"
-          aria-label="Toggle navigation menu"
+          aria-controls="mobile-drawer"
+          aria-label="Open menu"
         >
+          <span></span>
           <span></span>
           <span></span>
         </button>
       </div>
     </div>
 
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <a href="#departments">Specialties</a>
-      <a href="#facilities">Facilities</a>
-      <a href="#founders">Founders</a>
-      <a href="#visit">Book &amp; Visit</a>
-      <button type="button" class="btn-solid btn-block" data-open-booking>
-        Book appointment
-      </button>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="departments.html">Departments</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="contact.html">Contact</a>
+        <button type="button" class="btn btn-primary btn-block" data-open-booking="">
+          Book Appointment
+        </button>
+      </nav>
     </div>
   </header>
 
-  <main id="main">
-    <!-- Asymmetric 50/50 Editorial Split Hero -->
+  <main id="main-content">
+    <!-- 3. Hero -->
     <section class="hero" id="top">
-      <div class="hero-left">
-        <div class="hero-left-inner">
-          <p class="hero-kicker">
-            <span class="kicker-rule" aria-hidden="true"></span>
-            Multi-Specialty Hospital · Founded by MPM
-          </p>
-
-          <h1 class="hero-headline">
-            Healthcare designed around <em>people.</em>
-          </h1>
-
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Founded by Mourya, Prashanth &amp; Mohan</span>
+          <h1 class="hero-title">Calm, modern care you can trust every day.</h1>
           <p class="hero-lead">
-            Modern multi-specialty care guided by compassion — founded by
-            <strong>Mourya, Prashanth &amp; Mohan</strong>.
+            MPM Karuna Hospital unites 12 multi-specialty departments, modern diagnostics,
+            and round-the-clock emergency support under one roof.
           </p>
 
-          <div class="hero-cta">
-            <a href="#visit" class="btn-solid btn-lg">
-              Book an appointment
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="#departments" class="btn-underline">Explore 12 specialties</a>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking="">
+              Book Appointment
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <a href="doctors.html" class="btn btn-outline btn-lg">Find a Doctor</a>
           </div>
 
-          <dl class="hero-facts">
-            <div>
-              <dt>24/7</dt>
-              <dd>Emergency &amp; ICU</dd>
-            </div>
-            <div>
-              <dt>12</dt>
-              <dd>Specialties</dd>
-            </div>
-            <div>
-              <dt>3</dt>
-              <dd>Founding Directors</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-
-      <!-- Full-Bleed Architectural Brand Panel -->
-      <div class="hero-right">
-        <div class="arch-stage">
-          <div class="arch-frame">
-            <div class="arch-content has-photo" id="hero-arch-content">
-              <img
-                src="assets/atrium.jpg"
-                alt="Sunlit modern atrium lobby at MPM Karuna Hospital"
-                class="arch-photo"
+          <div class="hero-search" role="search">
+            <div class="search-bar">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <label for="hero-search-input" class="sr-only">Search doctors or specialities</label>
+              <input
+                type="search"
+                id="hero-search-input"
+                placeholder="Search doctors or specialities (e.g., Heart, Ortho, Child)..."
+                autocomplete="off"
+                aria-controls="hero-search-results"
               />
-              <div class="arch-photo-tag">
-                <em>Karuna</em> · Warm, modern healing spaces
-              </div>
+              <button type="button" class="btn btn-teal btn-sm" data-open-booking="">Search</button>
             </div>
+            <div class="search-results" id="hero-search-results" hidden></div>
           </div>
         </div>
 
-        <div class="hero-quick-bar">
-          <span class="quick-label">Quick care finder</span>
-          <div class="quick-chips">
-            <button type="button" data-jump-spec="cardiology">Heart</button>
-            <button type="button" data-jump-spec="obgyn">Maternity</button>
-            <button type="button" data-jump-spec="orthopedics">Bone &amp; Joint</button>
-            <button type="button" data-jump-spec="pediatrics">Child Care</button>
-            <button type="button" data-jump-spec="diagnostics">Lab &amp; Scans</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Editorial Department Directory (List + Sticky Preview — Zero Box Grid!) -->
-    <section class="section section-white" id="departments">
-      <div class="wrap">
-        <div class="section-intro">
-          <div>
-            <p class="eyebrow">01 — Clinical Directory</p>
-            <h2>Specialties built to <em>work together.</em></h2>
-          </div>
-          <div class="dir-search">
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" />
-              <path d="m13.5 13.5 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-            </svg>
-            <input
-              type="search"
-              id="dept-search"
-              placeholder="Find a department or symptom..."
-              aria-label="Search departments"
-            />
-          </div>
-        </div>
-
-        <div class="cat-strip" role="tablist" aria-label="Filter specialties">
-          <button type="button" class="cat-tab active" role="tab" aria-selected="true" data-cat="all">All (12)</button>
-          <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="vital">Heart, Brain &amp; Lungs</button>
-          <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="surgical">Surgical &amp; Ortho</button>
-          <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="family">Women, Child &amp; Adult</button>
-          <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="support">Digestive, Renal &amp; Lab</button>
-        </div>
-
-        <div class="directory-layout">
-          <div class="dept-list" id="dept-list" role="list"></div>
-
-          <aside class="dept-preview" id="dept-preview" aria-live="polite">
-            <div class="preview-inner">
-              <span class="preview-tag" id="prev-tag">Heart Care</span>
-              <h3 id="prev-name">Cardiology</h3>
-              <p class="preview-desc" id="prev-desc"></p>
-              <ul class="preview-services" id="prev-services"></ul>
-              <div class="preview-meta">
-                <span>OPD Hours (Draft)</span>
-                <strong id="prev-schedule"></strong>
-              </div>
-              <button type="button" class="btn-solid btn-block" id="prev-book-btn">
-                Book this department
-              </button>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- Full-Bleed Botanical Teal-Navy Facilities Band -->
-    <section class="section section-teal" id="facilities">
-      <div class="wrap fac-split">
-        <div class="fac-lead">
-          <p class="eyebrow eyebrow-gold">02 — Infrastructure</p>
-          <h2>Quiet spaces for <em>confident recovery.</em></h2>
-          <p class="fac-note">
-            Every clinical wing is planned around hygiene, quick response, and family comfort.
-          </p>
-          <figure class="fac-photo-wrap">
+        <div class="hero-media">
+          <div class="hero-photo-frame">
             <img
-              src="assets/consultation.jpg"
-              alt="Compassionate physician consultation at MPM Karuna Hospital"
-              loading="lazy"
+              src="assets/exterior.jpg"
+              alt="MPM Karuna Hospital exterior pavilion and courtyard"
+              loading="eager"
             />
-          </figure>
-          <a href="#visit" class="btn-gold">Enquire about admissions</a>
+          </div>
+          <div class="hero-caption-card">
+            <div>
+              <strong>24×7 Multi-Specialty Campus</strong>
+              <span>OPD Hours: Mon–Sat, 9:00 AM – 8:00 PM [Placeholder]</span>
+            </div>
+            <span class="placeholder-tag">Concept Photo</span>
+          </div>
         </div>
-
-        <ol class="fac-rows">
-          <li class="fac-row">
-            <span class="fac-num">01</span>
-            <div>
-              <h3>24×7 Emergency &amp; Trauma</h3>
-              <p>Rapid triage, stabilization bays, and round-the-clock emergency officers.</p>
-            </div>
-            <span class="fac-state">Always Open</span>
-          </li>
-          <li class="fac-row">
-            <span class="fac-num">02</span>
-            <div>
-              <h3>Intensive Care Units (ICU)</h3>
-              <p>Multi-parameter critical monitoring for medical, surgical, and newborn care.</p>
-            </div>
-            <span class="fac-state">Monitored</span>
-          </li>
-          <li class="fac-row">
-            <span class="fac-num">03</span>
-            <div>
-              <h3>Modular Operation Theatres</h3>
-              <p>Controlled airflow suites ready for minimally invasive and major surgeries.</p>
-            </div>
-            <span class="fac-state">HEPA Ready</span>
-          </li>
-          <li class="fac-row">
-            <span class="fac-num">04</span>
-            <div>
-              <h3>Diagnostics &amp; Imaging Lab</h3>
-              <p>Pathology, digital X-ray, ultrasound, and cardiac screening under one roof.</p>
-            </div>
-            <span class="fac-state">On Campus</span>
-          </li>
-          <li class="fac-row">
-            <span class="fac-num">05</span>
-            <div>
-              <h3>Pharmacy, Ambulance &amp; Suites</h3>
-              <p>24×7 dispensing, safe transport, and private or family recovery rooms.</p>
-            </div>
-            <span class="fac-state">24×7 Desk</span>
-          </li>
-        </ol>
       </div>
     </section>
 
-    <!-- Editorial Founders Gallery -->
-    <section class="section section-warm" id="founders">
-      <div class="wrap">
-        <div class="founders-head">
+    <!-- 4. Quick Actions -->
+    <section class="quick-actions-wrap" aria-label="Quick actions">
+      <div class="container">
+        <div class="quick-grid">
+          <a href="doctors.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">
+              <svg class="ico ico-lg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+            </span>
+            <span>
+              <strong>Find a Doctor</strong>
+              <small>Browse by speciality</small>
+            </span>
+          </a>
+
+          <button type="button" class="quick-card" data-open-booking="">
+            <span class="quick-icon" aria-hidden="true">
+              <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg>
+            </span>
+            <span>
+              <strong>Book Appointment</strong>
+              <small>3-step online request</small>
+            </span>
+          </button>
+
+          <a href="#facilities" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">
+              <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M9 3h6m-4 0v5l-5 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M8 14h8"/></svg>
+            </span>
+            <span>
+              <strong>Lab Reports</strong>
+              <small>Portal link [Placeholder]</small>
+            </span>
+          </a>
+
+          <a href="#faq-location" class="quick-card quick-card-er">
+            <span class="quick-icon" aria-hidden="true">
+              <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10M7 12h10"/></svg>
+            </span>
+            <span>
+              <strong>Emergency</strong>
+              <small>24×7: +91 XXXX-XXXXXX</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Specialities Grid -->
+    <section class="section section-grey" id="departments">
+      <div class="container">
+        <div class="section-head">
           <div>
-            <p class="eyebrow">03 — Ownership</p>
-            <h2>The people behind <em>MPM.</em></h2>
+            <p class="eyebrow">Specialities</p>
+            <h2>12 Multi-Specialty Departments</h2>
+            <p class="section-sub">Filter by care area or click any department to view services and book.</p>
           </div>
-          <span class="monogram-bg" aria-hidden="true">MPM</span>
+          <a href="departments.html" class="btn btn-outline btn-sm">View All Departments</a>
         </div>
 
-        <div class="founders-row">
-          <article class="portrait-item">
-            <div class="portrait-arch p-navy">
-              <span class="p-initial">M</span>
-              <span class="p-caption">Portrait slot</span>
-            </div>
-            <div class="portrait-meta">
-              <h3>Mourya</h3>
-              <span>Co-Founder &amp; Owner</span>
-            </div>
-          </article>
-
-          <article class="portrait-item portrait-offset">
-            <div class="portrait-arch p-gold">
-              <span class="p-initial">P</span>
-              <span class="p-caption">Portrait slot</span>
-            </div>
-            <div class="portrait-meta">
-              <h3>Prashanth</h3>
-              <span>Co-Founder &amp; Owner</span>
-            </div>
-          </article>
-
-          <article class="portrait-item">
-            <div class="portrait-arch p-teal">
-              <span class="p-initial">M</span>
-              <span class="p-caption">Portrait slot</span>
-            </div>
-            <div class="portrait-meta">
-              <h3>Mohan</h3>
-              <span>Co-Founder &amp; Owner</span>
-            </div>
-          </article>
+        <div class="filter-pills" role="tablist" aria-label="Filter specialities">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-cat="all">All (12)</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="vital">Heart, Brain &amp; Lungs</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="surgical">Surgical &amp; Ortho</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="family">Women, Child &amp; Adult</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="support">Digestive, Renal &amp; Lab</button>
         </div>
+
+        <div class="spec-grid" id="spec-grid"></div>
       </div>
     </section>
 
-    <!-- Editorial Campus Photo Break -->
-    <section class="campus-band" aria-label="Hospital campus preview">
-      <img
-        src="assets/exterior.jpg"
-        alt="MPM Karuna Hospital limestone pavilion and courtyard"
-        loading="lazy"
-      />
-      <div class="campus-overlay">
-        <div class="wrap campus-caption">
-          <span class="eyebrow eyebrow-gold">Concept Vision</span>
-          <p>A calm, welcoming campus crafted for <em>patients &amp; families.</em></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3-Step Guided Appointment & Contact -->
-    <section class="section section-white" id="visit">
-      <div class="wrap visit-grid">
-        <div class="visit-info">
-          <p class="eyebrow">04 — Book &amp; Visit</p>
-          <h2>Start your visit in <em>three steps.</em></h2>
-
-          <div class="contact-details">
-            <div class="cd-row">
-              <span>Emergency (24×7)</span>
-              <strong>+91 XXXX-XXXXXX</strong>
-            </div>
-            <div class="cd-row">
-              <span>OPD Appointments</span>
-              <strong>+91 XXXX-XXXXXX</strong>
-            </div>
-            <div class="cd-row">
-              <span>OPD Hours</span>
-              <strong>Mon – Sat, 9:00 AM – 8:00 PM</strong>
-            </div>
-            <div class="cd-row">
-              <span>Email</span>
-              <strong>care@mpmkarunahospital.com</strong>
-            </div>
-            <div class="cd-row">
-              <span>Address (Draft)</span>
-              <strong>[Street Address, Landmark, City — PIN]</strong>
-            </div>
-          </div>
-
-          <p class="draft-note">
-            Placeholder contact info — replace with verified hospital details before going live.
+    <!-- 6. Why Choose Us with Key Numbers -->
+    <section class="section" id="why-us">
+      <div class="container why-grid">
+        <div>
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>Built around safety, clarity, and compassion.</h2>
+          <p class="section-sub">
+            Founded on the principle of <em>Karuna</em> by Mourya, Prashanth, and Mohan,
+            every wing is organized to make care calm and easy to navigate.
           </p>
+
+          <div class="why-list">
+            <div class="why-item">
+              <span class="why-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M12 3 4 7v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3>Transparent Care Guidance</h3>
+                <p>Clear explanations of diagnostics, treatment steps, and OPD schedules.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M14.5 19c0-2 1.5-3.6 3.5-3.6"/></svg>
+              </span>
+              <div>
+                <h3>Coordinated Multidisciplinary Teams</h3>
+                <p>Emergency, diagnostics, surgery, and inpatient care connected under one roof.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <h3>Round-the-Clock Emergency Readiness</h3>
+                <p>Continuous emergency, ICU, lab, and pharmacy support when timing matters most.</p>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- True 3-Step Guided Booking Wizard -->
-        <div class="wizard-card" id="booking-wizard">
-          <div class="wizard-progress" aria-label="Booking steps">
-            <button type="button" class="wiz-step active" data-step-dot="1"><span>1</span> Department</button>
-            <button type="button" class="wiz-step" data-step-dot="2"><span>2</span> Date &amp; Time</button>
-            <button type="button" class="wiz-step" data-step-dot="3"><span>3</span> Details</button>
+        <div class="stats-grid" aria-label="Hospital key figures">
+          <div class="stat-card">
+            <strong>24/7</strong>
+            <span>Emergency &amp; ICU Readiness</span>
+          </div>
+          <div class="stat-card">
+            <strong>12</strong>
+            <span>Multi-Specialty Departments</span>
+          </div>
+          <div class="stat-card">
+            <strong>3</strong>
+            <span>Founding Directors (M · P · M)</span>
+          </div>
+          <div class="stat-card">
+            <strong>[TBD]</strong>
+            <span>Beds &amp; Specialist Count</span>
+            <span class="placeholder-tag">Add verified figure</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Featured Doctors (Placeholders — Zero Invented Profiles) -->
+    <section class="section section-teal-tint" id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Medical Team</p>
+            <h2>Featured Doctors</h2>
+            <p class="section-sub">Doctor profiles are placeholders until verified details and photos are added.</p>
+          </div>
+          <a href="doctors.html" class="btn btn-outline btn-sm">View All Doctors</a>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+              <span>Doctor Photo [Placeholder]</span>
+            </div>
+            <div class="doctor-body">
+              <h3>[Doctor Name — Placeholder]</h3>
+              <span class="doctor-spec">Cardiology</span>
+              <p class="doctor-exp">Experience: [Years &amp; Qualifications Placeholder]</p>
+              <div class="doctor-actions">
+                <a href="doctor-profile.html" class="btn btn-outline btn-sm">View Profile</a>
+                <button type="button" class="btn btn-primary btn-sm" data-open-booking="Cardiology">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+              <span>Doctor Photo [Placeholder]</span>
+            </div>
+            <div class="doctor-body">
+              <h3>[Doctor Name — Placeholder]</h3>
+              <span class="doctor-spec">Orthopedics</span>
+              <p class="doctor-exp">Experience: [Years &amp; Qualifications Placeholder]</p>
+              <div class="doctor-actions">
+                <a href="doctor-profile.html" class="btn btn-outline btn-sm">View Profile</a>
+                <button type="button" class="btn btn-primary btn-sm" data-open-booking="Orthopedics">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+              <span>Doctor Photo [Placeholder]</span>
+            </div>
+            <div class="doctor-body">
+              <h3>[Doctor Name — Placeholder]</h3>
+              <span class="doctor-spec">OB-GYN &amp; Maternity</span>
+              <p class="doctor-exp">Experience: [Years &amp; Qualifications Placeholder]</p>
+              <div class="doctor-actions">
+                <a href="doctor-profile.html" class="btn btn-outline btn-sm">View Profile</a>
+                <button type="button" class="btn btn-primary btn-sm" data-open-booking="OB-GYN &amp; Maternity">Book</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Facilities & Technology Gallery -->
+    <section class="section" id="facilities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Facilities &amp; Technology</p>
+            <h2>Modern Healing Infrastructure</h2>
+            <p class="section-sub">Concept photography shown alongside planned campus facilities.</p>
+          </div>
+          <a href="about.html" class="btn btn-outline btn-sm">About Our Hospital</a>
+        </div>
+
+        <div class="fac-layout">
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item-wide">
+              <img src="assets/exterior.jpg" alt="Hospital pavilion exterior concept" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/atrium.jpg" alt="Sunlit hospital atrium lobby concept" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/consultation.jpg" alt="Doctor consultation room concept" loading="lazy" />
+            </figure>
           </div>
 
-          <form id="wizard-form" novalidate>
-            <!-- Step 1 -->
-            <div class="wiz-pane active" data-pane="1">
-              <h3>Which department do you need?</h3>
-              <div class="wiz-pills" id="wiz-dept-pills"></div>
-              <div class="wiz-actions">
-                <span class="wiz-hint" id="wiz-step1-hint">Pick one to continue</span>
-                <button type="button" class="btn-solid" id="wiz-next-1" disabled>Next step →</button>
+          <div class="fac-list">
+            <div class="fac-row">
+              <span class="fac-ico" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10M7 12h10"/></svg>
+              </span>
+              <div>
+                <h3>24×7 Emergency &amp; Trauma</h3>
+                <p>Rapid triage, stabilization bays, and round-the-clock emergency officers.</p>
               </div>
             </div>
-
-            <!-- Step 2 -->
-            <div class="wiz-pane" data-pane="2" hidden>
-              <h3>Choose a date &amp; time window</h3>
-              <label class="field">
-                <span>Preferred date</span>
-                <input type="date" id="wiz-date" name="date" required />
-              </label>
-              <div class="slot-group">
-                <span class="field-label">Time window</span>
-                <div class="slot-row">
-                  <button type="button" class="slot-btn active" data-slot="Morning · 9 AM – 12:30 PM">Morning</button>
-                  <button type="button" class="slot-btn" data-slot="Afternoon · 12:30 – 4 PM">Afternoon</button>
-                  <button type="button" class="slot-btn" data-slot="Evening · 4 – 8 PM">Evening</button>
-                </div>
-              </div>
-              <div class="wiz-actions">
-                <button type="button" class="btn-ghost" data-prev="1">← Back</button>
-                <button type="button" class="btn-solid" id="wiz-next-2">Next step →</button>
+            <div class="fac-row">
+              <span class="fac-ico" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>
+              </span>
+              <div>
+                <h3>Intensive Care Units (ICU)</h3>
+                <p>Multi-parameter critical monitoring for medical, surgical, and newborn care.</p>
               </div>
             </div>
-
-            <!-- Step 3 -->
-            <div class="wiz-pane" data-pane="3" hidden>
-              <h3>Your contact details</h3>
-              <div class="wiz-summary-line" id="wiz-summary-line"></div>
-              <label class="field">
-                <span>Patient full name</span>
-                <input type="text" id="wiz-name" name="name" placeholder="e.g., Arjun Rao" required />
-              </label>
-              <label class="field">
-                <span>Mobile number</span>
-                <input type="tel" id="wiz-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
-              </label>
-              <div class="wiz-actions">
-                <button type="button" class="btn-ghost" data-prev="2">← Back</button>
-                <button type="submit" class="btn-gold">Confirm request</button>
+            <div class="fac-row">
+              <span class="fac-ico" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <div>
+                <h3>Modular Operation Theatres</h3>
+                <p>Controlled airflow suites ready for minimally invasive and major surgeries.</p>
               </div>
             </div>
-
-            <!-- Success Ticket -->
-            <div class="wiz-pane" data-pane="done" hidden>
-              <div class="ticket">
-                <span class="ticket-badge">Draft Confirmation</span>
-                <h3 id="ticket-title">Request received</h3>
-                <p id="ticket-sub">Connect this form to WhatsApp or your hospital desk to send live SMS confirmations.</p>
-                <dl class="ticket-dl">
-                  <div><dt>Reference</dt><dd id="ticket-ref">MPM-2026-0000</dd></div>
-                  <div><dt>Patient</dt><dd id="ticket-name"></dd></div>
-                  <div><dt>Department</dt><dd id="ticket-dept"></dd></div>
-                  <div><dt>When</dt><dd id="ticket-when"></dd></div>
-                </dl>
-                <button type="button" class="btn-solid btn-block" id="wiz-reset">Book another visit</button>
+            <div class="fac-row">
+              <span class="fac-ico" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M9 3h6m-4 0v5l-5 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-5-9V3"/></svg>
+              </span>
+              <div>
+                <h3>Diagnostics &amp; Imaging Lab</h3>
+                <p>Pathology, digital X-ray, ultrasound, and cardiac screening under one roof.</p>
               </div>
             </div>
-          </form>
+            <div class="fac-row">
+              <span class="fac-ico" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M4 18V9.5A2.5 2.5 0 0 1 6.5 7h11A2.5 2.5 0 0 1 20 9.5V18M3 14h18"/></svg>
+              </span>
+              <div>
+                <h3>Pharmacy, Ambulance &amp; Suites</h3>
+                <p>24×7 dispensing, safe transport, and private or family recovery rooms.</p>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 9. Health Packages (Placeholders) -->
+    <section class="section section-grey" id="packages">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Preventive Care</p>
+          <h2>Health Checkup Packages</h2>
+          <p class="section-sub">Draft placeholders — replace test lists and pricing once finalized.</p>
+        </div>
+
+        <div class="pkg-grid">
+          <article class="pkg-card">
+            <span class="placeholder-tag">Placeholder Package</span>
+            <h3>Essential Wellness Check</h3>
+            <p class="pkg-desc">Routine baseline health screening for adults.</p>
+            <div class="pkg-price">[Price TBD]</div>
+            <ul class="pkg-list">
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Test list placeholder — e.g., Blood Panels]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Imaging / ECG placeholder]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Physician review consultation</span></li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-booking="Internal Medicine">Enquire Package</button>
+          </article>
+
+          <article class="pkg-card pkg-card-featured">
+            <span class="placeholder-tag">Placeholder Package</span>
+            <h3>Executive Heart &amp; Body</h3>
+            <p class="pkg-desc">Expanded cardiac and preventive evaluation.</p>
+            <div class="pkg-price">[Price TBD]</div>
+            <ul class="pkg-list">
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Essential screening placeholder]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Cardiac screening placeholder]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Specialist consultation</span></li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" data-open-booking="Cardiology">Book Package</button>
+          </article>
+
+          <article class="pkg-card">
+            <span class="placeholder-tag">Placeholder Package</span>
+            <h3>Women’s Preventive Care</h3>
+            <p class="pkg-desc">Screening tailored for women’s wellness needs.</p>
+            <div class="pkg-price">[Price TBD]</div>
+            <ul class="pkg-list">
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Lab panels placeholder]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>[Gynecological screening placeholder]</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Follow-up consultation</span></li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-booking="OB-GYN &amp; Maternity">Enquire Package</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Patient Testimonials (Placeholders Only) -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Patient Stories</p>
+          <h2>Patient Testimonials</h2>
+          <p class="section-sub">Placeholders only — publish verified patient reviews with consent.</p>
+        </div>
+
+        <div class="test-grid">
+          <article class="test-card">
+            <span class="placeholder-tag">Review Placeholder 01</span>
+            <p>“Add a verified patient testimonial describing their consultation, care experience, or recovery.”</p>
+            <div class="test-author">
+              <div>
+                <strong>[Patient Name]</strong>
+                <span>[Department]</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-card">
+            <span class="placeholder-tag">Review Placeholder 02</span>
+            <p>“Add a verified family feedback quote highlighting communication, cleanliness, and support.”</p>
+            <div class="test-author">
+              <div>
+                <strong>[Patient Name]</strong>
+                <span>[Department]</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-card">
+            <span class="placeholder-tag">Review Placeholder 03</span>
+            <p>“Add a verified review once real patient testimonials are approved for publishing.”</p>
+            <div class="test-author">
+              <div>
+                <strong>[Patient Name]</strong>
+                <span>[Department]</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Insurance Partners (Placeholders Only) -->
+    <section class="section section-grey" id="insurance">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Cashless &amp; TPA</p>
+          <h2>Insurance Partners</h2>
+          <p class="section-sub">Replace tiles below with logos of your confirmed insurance and TPA partners.</p>
+        </div>
+
+        <div class="ins-grid">
+          <div class="ins-tile">[Insurer 1 Placeholder]</div>
+          <div class="ins-tile">[Insurer 2 Placeholder]</div>
+          <div class="ins-tile">[Insurer 3 Placeholder]</div>
+          <div class="ins-tile">[Insurer 4 Placeholder]</div>
+          <div class="ins-tile">[Insurer 5 Placeholder]</div>
+          <div class="ins-tile">[TPA Desk Placeholder]</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ & Location Map -->
+    <section class="section" id="faq-location">
+      <div class="container faq-map-grid">
+        <div>
+          <p class="eyebrow">Helpful Answers</p>
+          <h2>Frequently Asked Questions</h2>
+          <p class="section-sub" style="margin-bottom: 1.75rem;">Quick guidance for patients and visiting families.</p>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Is emergency care available 24 hours a day?</span>
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Yes. MPM Karuna Hospital provides 24×7 Emergency &amp; Trauma readiness alongside ICU and pharmacy support.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How do I book an appointment?</span>
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Click “Book Appointment” from any page to choose a department, date, time window, and submit your details in three quick steps.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do you accept cashless insurance or TPA?</span>
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>[Placeholder] List confirmed insurance providers, TPAs, and required documents here before launch.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Who are the founders of MPM Karuna Hospital?</span>
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>MPM Karuna Hospital is founded by <strong>Mourya</strong>, <strong>Prashanth</strong>, and <strong>Mohan</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="map-card" aria-label="Hospital location map placeholder">
+          <div class="map-frame">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <strong>Google Map Embed [Placeholder]</strong>
+            <p>Insert your verified hospital map iframe and directions link here.</p>
+          </div>
+          <div class="map-meta">
+            <div>
+              <strong>Address</strong>
+              <span>[Street Address, Landmark, City, State — PIN]</span>
+            </div>
+            <div>
+              <strong>Emergency (24×7) &amp; Ambulance</strong>
+              <span>+91 XXXX-XXXXXX · +91 XXXX-XXXXXX</span>
+            </div>
+            <div>
+              <strong>OPD Hours [Placeholder]</strong>
+              <span>Mon – Sat, 9:00 AM – 8:00 PM</span>
+            </div>
+            <a href="contact.html" class="btn btn-outline btn-block">Contact &amp; Directions</a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
-  <!-- Minimal Navy Footer -->
-  <footer class="footer">
-    <div class="wrap footer-grid">
+  <!-- Detailed Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <div class="footer-logo-plate">
-          <img src="assets/mpm-karuna-logo.webp" alt="MPM Karuna Hospital" />
+          <img src="assets/mpm-karuna-logo.webp" alt="MPM Karuna Hospital logo" />
         </div>
-        <p>Multi-specialty care founded by Mourya, Prashanth &amp; Mohan.</p>
+        <p>Clean, compassionate multi-specialty healthcare focused on patient safety and clarity.</p>
+        <div class="footer-founders">Founded by Mourya, Prashanth &amp; Mohan</div>
       </div>
+
       <div class="footer-col">
         <h4>Hospital</h4>
-        <a href="#departments">Specialties</a>
-        <a href="#facilities">Facilities</a>
-        <a href="#founders">Founders</a>
-        <a href="#visit">Book &amp; Visit</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Key Care</h4>
-        <button type="button" class="foot-link-btn" data-jump-spec="cardiology">Cardiology</button>
-        <button type="button" class="foot-link-btn" data-jump-spec="obgyn">Maternity &amp; OB-GYN</button>
-        <button type="button" class="foot-link-btn" data-jump-spec="orthopedics">Orthopedics</button>
-        <button type="button" class="foot-link-btn" data-jump-spec="pediatrics">Pediatrics &amp; NICU</button>
+        <h4>Specialities</h4>
+        <ul>
+          <li><a href="departments.html">Cardiology</a></li>
+          <li><a href="departments.html">Neurology &amp; Spine</a></li>
+          <li><a href="departments.html">Orthopedics</a></li>
+          <li><a href="departments.html">OB-GYN &amp; Maternity</a></li>
+          <li><a href="departments.html">Pediatrics &amp; NICU</a></li>
+          <li><a href="departments.html">Diagnostics &amp; Lab</a></li>
+        </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Draft Contact</h4>
-        <span>ER: +91 XXXX-XXXXXX</span>
-        <span>OPD: +91 XXXX-XXXXXX</span>
-        <span>care@mpmkarunahospital.com</span>
+        <h4>Emergency &amp; Contact</h4>
+        <div class="footer-er-box">
+          <span>24×7 Emergency &amp; Ambulance</span>
+          <strong>+91 XXXX-XXXXXX</strong>
+        </div>
+        <p class="footer-contact-line">OPD: +91 XXXX-XXXXXX</p>
+        <p class="footer-contact-line">Email: care@mpmkarunahospital.com [Placeholder]</p>
+        <p class="footer-contact-line">[Street Address, City, PIN]</p>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <div class="wrap footer-bottom-inner">
-        <span>© 2026 MPM Karuna Hospital</span>
-        <span>Website Draft · Ready for launch details</span>
+      <div class="container footer-bottom-inner">
+        <span>© 2026 MPM Karuna Hospital. All rights reserved.</span>
+        <span>Website Draft · Replace marked placeholders before launch</span>
       </div>
     </div>
   </footer>
 
-  <!-- Mobile Slide-Over Detail Drawer -->
-  <div class="drawer-backdrop" id="drawer-backdrop" hidden>
-    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
-      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close">×</button>
-      <span class="preview-tag" id="drawer-tag"></span>
-      <h3 id="drawer-title"></h3>
-      <p class="preview-desc" id="drawer-desc"></p>
-      <ul class="preview-services" id="drawer-services"></ul>
-      <div class="preview-meta">
-        <span>OPD Hours (Draft)</span>
-        <strong id="drawer-schedule"></strong>
+  <!-- Fixed Mobile Call & Book Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick call and booking bar">
+    <a href="tel:+910000000000" class="btn btn-emergency btn-sm" aria-label="Call Emergency placeholder">
+      <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+      Call ER
+    </a>
+    <button type="button" class="btn btn-primary btn-sm" data-open-booking="">
+      Book Appointment
+    </button>
+  </div>
+
+  <!-- Department Slide-Over Drawer -->
+  <div class="backdrop backdrop-drawer" id="dept-backdrop" hidden>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="dept-title">
+      <button type="button" class="close-btn" id="dept-close" aria-label="Close department details">
+        <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="drawer-tag" id="dept-tag"></span>
+      <h3 id="dept-title"></h3>
+      <p class="drawer-desc" id="dept-desc"></p>
+      <ul class="drawer-services" id="dept-services"></ul>
+      <div class="drawer-meta">
+        <span>OPD Schedule [Placeholder]</span>
+        <strong id="dept-schedule"></strong>
       </div>
-      <button type="button" class="btn-solid btn-block" id="drawer-book-btn">
+      <button type="button" class="btn btn-primary btn-block" id="dept-book-btn">
         Book this department
       </button>
+    </div>
+  </div>
+
+  <!-- 3-Step Booking Modal -->
+  <div class="backdrop" id="book-backdrop" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="book-title">
+      <button type="button" class="close-btn" id="book-close" aria-label="Close booking form">
+        <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="drawer-tag">MPM Karuna Hospital</span>
+      <h3 id="book-title">Book an Appointment</h3>
+
+      <div class="wiz-progress" aria-label="Booking steps">
+        <button type="button" class="wiz-step active" data-step-dot="1"><span>1</span> Department</button>
+        <button type="button" class="wiz-step" data-step-dot="2"><span>2</span> Date &amp; Time</button>
+        <button type="button" class="wiz-step" data-step-dot="3"><span>3</span> Details</button>
+      </div>
+
+      <form id="wiz-form" novalidate>
+        <div class="wiz-pane" data-pane="1">
+          <p class="drawer-desc">Select the department you would like to consult:</p>
+          <div class="wiz-pills" id="wiz-dept-pills"></div>
+          <div class="wiz-actions">
+            <span class="wiz-hint" id="wiz-step1-hint">Select a specialty to continue</span>
+            <button type="button" class="btn btn-primary btn-sm" id="wiz-next-1" disabled>Next step →</button>
+          </div>
+        </div>
+
+        <div class="wiz-pane" data-pane="2" hidden>
+          <div class="field">
+            <label for="wiz-date">Preferred date</label>
+            <input type="date" id="wiz-date" name="date" required />
+          </div>
+          <span class="field-label">Time window</span>
+          <div class="slot-row">
+            <button type="button" class="slot-btn active" data-slot="Morning · 9 AM – 12:30 PM">Morning</button>
+            <button type="button" class="slot-btn" data-slot="Afternoon · 12:30 – 4 PM">Afternoon</button>
+            <button type="button" class="slot-btn" data-slot="Evening · 4 – 8 PM">Evening</button>
+          </div>
+          <div class="wiz-actions">
+            <button type="button" class="btn btn-ghost btn-sm" data-prev="1">← Back</button>
+            <button type="button" class="btn btn-primary btn-sm" id="wiz-next-2">Next step →</button>
+          </div>
+        </div>
+
+        <div class="wiz-pane" data-pane="3" hidden>
+          <div class="wiz-summary" id="wiz-summary"></div>
+          <div class="form-error" id="wiz-error" role="alert" hidden></div>
+          <div class="field">
+            <label for="wiz-name">Patient full name</label>
+            <input type="text" id="wiz-name" name="name" placeholder="Enter full name" required />
+          </div>
+          <div class="field">
+            <label for="wiz-phone">Mobile number</label>
+            <input type="tel" id="wiz-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+          <div class="wiz-actions">
+            <button type="button" class="btn btn-ghost btn-sm" data-prev="2">← Back</button>
+            <button type="submit" class="btn btn-primary btn-sm" id="wiz-submit">Confirm Request</button>
+          </div>
+        </div>
+
+        <div class="wiz-pane" data-pane="done" hidden>
+          <span class="ticket-badge">Draft Confirmation</span>
+          <h3>Request Received</h3>
+          <p class="drawer-desc">This preview generates a reference locally. Connect it to your hospital desk or API for live SMS confirmations.</p>
+          <dl class="ticket-dl">
+            <div><dt>Reference</dt><dd id="ticket-ref">MPM-2026-0000</dd></div>
+            <div><dt>Patient</dt><dd id="ticket-name"></dd></div>
+            <div><dt>Department</dt><dd id="ticket-dept"></dd></div>
+            <div><dt>When</dt><dd id="ticket-when"></dd></div>
+          </dl>
+          <button type="button" class="btn btn-primary btn-block" id="wiz-reset">Book Another Visit</button>
+        </div>
+      </form>
     </div>
   </div>
 
